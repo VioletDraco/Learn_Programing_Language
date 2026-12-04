@@ -42,8 +42,8 @@ This repository collects my exercises and projects while learning programming: f
 | 2 | Library management system | C++ | 🟡 Medium | ⬜ To do | [📎 Open](C++) |
 | 3 | To-do list app | Kotlin | 🟡 Medium | ⬜ To do | [📎 Open](Kotlin) |
 | 4 | BMI calculator for Android | Kotlin | 🟢 Easy | ⬜ To do | [📎 Open](Kotlin) |
-| 5 | Number guessing game | Python | 🟢 Easy | ⬜ To do | [📎 Open](Python/Python) |
-| 6 | File organizer script | Python | 🟡 Medium | ⬜ To do | [📎 Open](Python/Python) |
+| 5 | Number guessing game | Python | 🟢 Easy | ✅ Done | [📎 Open](Python/Python) |
+| 6 | File organizer script | Python | 🟡 Medium | ✅ Done | [📎 Open](Python/Python) |
 | 7 | Notepad application | PyQt | 🟡 Medium | ⬜ To do | [📎 Open](Python/Python%28PyQt%29) |
 | 8 | Expense tracker with a GUI | PyQt | 🔴 Hard | ⬜ To do | [📎 Open](Python/Python%28PyQt%29) |
 | 9 | Personal portfolio website | React | 🟡 Medium | ⬜ To do | [📎 Open](React) |
