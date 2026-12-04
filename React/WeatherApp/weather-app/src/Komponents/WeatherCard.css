@@ -1,0 +1,56 @@
+.weather-card{
+    text-align: center;
+    animation: fadeIn .4s ease;
+}
+.weather-header{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    h2{
+        font-size: 1.8rem;
+        font-weight: 600;
+    }
+    img{
+        width: 70px;
+        height: 70px;
+    }
+}
+.weather-main{
+    .temperature{
+        font-size: 4rem;
+        font-weight: 700;
+        color: #38bdf8;
+        line-height: 1;
+        margin: .5rem 0;
+    }
+    .description{
+        color: #cbd5e1;
+        font-size: 1.1rem;
+        text-transform: capitalize;
+        margin-bottom: 2rem;
+    }
+}
+.weather-details{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 0.8rem;
+    border-top: 1px solid rgba(255,255,255,.1);
+    padding-top: 1.5rem;
+    .detail-item{
+        background: rgba(15,23,42,.5);
+        padding: .8rem;
+        border-radius: 10px;
+        display: flex;
+        flex-direction: column;
+        gap: 0.3rem;
+        span{
+            font-size: .8rem;
+            color: #94a3b8;
+        }
+        strong{
+            font-size:1.05rem;
+            color: #fff;
+        }
+    }
+}

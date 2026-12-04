@@ -47,7 +47,7 @@ This repository collects my exercises and projects while learning programming: f
 | 7 | Notepad application | PyQt | 🟡 Medium | ⬜ To do | [📎 Open](Python/Python%28PyQt%29) |
 | 8 | Expense tracker with a GUI | PyQt | 🔴 Hard | ⬜ To do | [📎 Open](Python/Python%28PyQt%29) |
 | 9 | Personal portfolio website | React | 🟡 Medium | ✅ Done | [📎 Open](React/PersonalPortfolio/portfolio/) |
-| 10 | Weather app using an API | React | 🔴 Hard | 🔄 In progress | [📎 Open](React/WeatherApp/) |
+| 10 | Weather app using an API | React | 🔴 Hard | ✅ Done | [📎 Open](React/WeatherApp/weather-app/) |
 
 **Links:** to point at a specific task, replace the path in `(...)` with your file or folder, e.g. `[📎 Open](C++/calculator/main.cpp)`.
 
@@ -114,7 +114,7 @@ npm run dev
 
 | Desktop (PyQt) | Web (React) | Mobile (Kotlin) |
 |:-:|:-:|:-:|
-| <img src="https://placehold.co/300x200?text=PyQt+App" alt="PyQt app placeholder"/> | <img src="https://placehold.co/300x200?text=React+App" alt="React app placeholder"/> | <img src="https://placehold.co/300x200?text=Kotlin+App" alt="Kotlin app placeholder"/> |
+| <img src="https://placehold.co/300x200?text=PyQt+App" alt="PyQt app placeholder"/> | <img src="./IMG/react-app.png" alt="React app placeholder"/> | <img src="https://placehold.co/300x200?text=Kotlin+App" alt="Kotlin app placeholder"/> |
 
 ---
 

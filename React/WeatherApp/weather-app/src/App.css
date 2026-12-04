@@ -1,0 +1,26 @@
+.weather-app{
+    width: 100%;
+    max-width: 450px;
+    background: rgba(30, 41, 59, .7);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 2.2rem;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    h1{
+        margin-bottom: 1.5rem;
+    }
+}
+.status-info{
+    text-align: center;
+    color: #94a3b8;
+    padding: 1rem;
+}
+.status-error{
+    text-align: center;
+    color: #f87171;
+    background: rgba(248, 113, 113, 0.1);
+    padding: .8rem;
+    border-radius: 8px;
+    border: 1px solid rgba(248, 113, 113, 0.3);
+}
