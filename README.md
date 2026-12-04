@@ -46,7 +46,7 @@ This repository collects my exercises and projects while learning programming: f
 | 6 | File organizer script | Python | 🟡 Medium | ✅ Done | [📎 Open](Python/Python) |
 | 7 | Notepad application | PyQt | 🟡 Medium | ⬜ To do | [📎 Open](Python/Python%28PyQt%29) |
 | 8 | Expense tracker with a GUI | PyQt | 🔴 Hard | ⬜ To do | [📎 Open](Python/Python%28PyQt%29) |
-| 9 | Personal portfolio website | React | 🟡 Medium | 🔄 In progress | [📎 Open](React/PersonalPortfolio/portfolio/) |
+| 9 | Personal portfolio website | React | 🟡 Medium | ✅ Done | [📎 Open](React/PersonalPortfolio/portfolio/) |
 | 10 | Weather app using an API | React | 🔴 Hard | ⬜ To do | [📎 Open](React/WeatherApp/) |
 
 **Links:** to point at a specific task, replace the path in `(...)` with your file or folder, e.g. `[📎 Open](C++/calculator/main.cpp)`.
