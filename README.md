@@ -114,7 +114,7 @@ npm run dev
 
 | Desktop (PyQt) | Web (React) | Mobile (Kotlin) |
 |:-:|:-:|:-:|
-| <img src="https://placehold.co/300x200?text=PyQt+App" alt="PyQt app placeholder"/> | <img src="./IMG/react-app.png" alt="React app placeholder"/> | <img src="https://placehold.co/300x200?text=Kotlin+App" alt="Kotlin app placeholder"/> |
+| <img src="https://placehold.co/300x200?text=PyQt+App" alt="PyQt app placeholder"/> | <img src="./IMG/react-app.png" width=300px height=200px alt="React app placeholder"/> | <img src="https://placehold.co/300x200?text=Kotlin+App" alt="Kotlin app placeholder"/> |
 
 ---
 
