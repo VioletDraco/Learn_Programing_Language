@@ -38,7 +38,7 @@ This repository collects my exercises and projects while learning programming: f
 
 | # | Task | Technology | Level | Status | Link |
 |:-:|:--|:--|:-:|:-:|:-:|
-| 1 | Console calculator | C++ | 🟢 Easy | 🔄 In progress | [📎 Open](C++) |
+| 1 | Console calculator | C++ | 🟢 Easy | ✅ Done | [📎 Open](C++) |
 | 2 | Library management system | C++ | 🟡 Medium | ⬜ To do | [📎 Open](C++) |
 | 3 | To-do list app | Kotlin | 🟡 Medium | ⬜ To do | [📎 Open](Kotlin) |
 | 4 | BMI calculator for Android | Kotlin | 🟢 Easy | ⬜ To do | [📎 Open](Kotlin) |
