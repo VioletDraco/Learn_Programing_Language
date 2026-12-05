@@ -48,6 +48,7 @@ This repository collects my exercises and projects while learning programming: f
 | 8 | Expense tracker with a GUI | PyQt | 🔴 Hard | ⬜ To do | [📎 Open](Python/Python%28PyQt%29) |
 | 9 | Personal portfolio website | React | 🟡 Medium | ✅ Done | [📎 Open](React/PersonalPortfolio/portfolio/) |
 | 10 | Weather app using an API | React | 🔴 Hard | ✅ Done | [📎 Open](React/WeatherApp/weather-app/) |
+| 11 | Currency Converter  | React | 🟡 Medium | 🔄 In progress | [📎 Open](React/CurrencyConverter/convertor/) |
 
 **Links:** to point at a specific task, replace the path in `(...)` with your file or folder, e.g. `[📎 Open](C++/calculator/main.cpp)`.
 
@@ -64,7 +65,8 @@ This repository collects my exercises and projects while learning programming: f
  ┃ ┗ 📂 Python(PyQt)
  ┣ 📂 React
  ┃ ┣ 📂 PersonalPortfolio
- ┃ ┗ 📂 WeatherApp
+ ┃ ┣ 📂 WeatherApp
+ ┃ ┗ 📂 CurrencyConverter
  ┗ 📜 README.md
 ```
 
