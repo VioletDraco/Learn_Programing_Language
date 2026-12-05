@@ -70,41 +70,6 @@ This repository collects my exercises and projects while learning programming: f
  ┗ 📜 README.md
 ```
 
-## ▶️ How to Run
-
-Replace the file names below with your own.
-
-**C++**
-```bash
-g++ "C++/main.cpp" -o app
-./app
-```
-
-**Kotlin (console programs)**
-```bash
-kotlinc Kotlin/Main.kt -include-runtime -d app.jar
-java -jar app.jar
-```
-Android projects: open the project folder in Android Studio and press **Run**.
-
-**Python**
-```bash
-python Python/Python/main.py
-```
-
-**PyQt**
-```bash
-pip install PyQt6
-python "Python/Python(PyQt)/main.py"
-```
-
-**React** (inside a project that has a `package.json` with a `dev` script, e.g. Vite)
-```bash
-cd React
-npm install
-npm run dev
-```
-
 ## 🎯 Goals
 
 - [ ] Finish all 10 tasks
