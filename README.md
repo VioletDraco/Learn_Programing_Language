@@ -50,7 +50,7 @@ This repository collects my exercises and projects while learning programming: f
 | 10 | Weather app using an API | React | 🔴 Hard | ✅ Done | [📎 Open](React/WeatherApp/weather-app/) |
 | 11 | Currency Converter  | React | 🔴 Hard | 🔄 In progress | [📎 Open](React/CurrencyConverter/convertor/) |
 
-**Links:** to point at a specific task, replace the path in `(...)` with your file or folder, e.g. `[📎 Open](C++/calculator/main.cpp)`.
+**Links:** to point at a specific task, replace the path in `(...)` with your file or folder, e.g. `[📎 Open]`.
 
 **Status:** ⬜ To do · 🔄 In progress · ✅ Done
 
