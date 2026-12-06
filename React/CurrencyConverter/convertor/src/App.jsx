@@ -105,7 +105,8 @@ function App() {
           </section>            
             {dateCurrencySection && 
               <section className='dateCurrencySection'>
-                  
+                  <h1>Start: {date1}; End: {date3}</h1>
+
               </section>
             }
         </section>
