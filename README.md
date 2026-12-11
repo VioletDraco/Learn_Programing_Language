@@ -38,16 +38,17 @@ This repository collects my exercises and projects while learning programming: f
 
 | # | Task | Technology | Level | Status | Link |
 |:-:|:--|:--|:-:|:-:|:-:|
-| 1 | Console calculator | C++ | 🟢 Easy | ✅ Done | [📎 Open](C++) |
-| 2 | Library management system | C++ | 🟡 Medium | ⬜ To do | [📎 Open](C++) |
-| 3 | To-do list app | Kotlin | 🟡 Medium | ⬜ To do | [📎 Open](Kotlin) |
-| 4 | BMI calculator for Android | Kotlin | 🟢 Easy | ⬜ To do | [📎 Open](Kotlin) |
-| 5 | Number guessing game | Python | 🟢 Easy | ✅ Done | [📎 Open](Python/Python) |
-| 6 | File organizer script | Python | 🟡 Medium | ✅ Done | [📎 Open](Python/Python) |
-| 7 | Notepad application | PyQt | 🟡 Medium | ⬜ To do | [📎 Open](Python/Python%28PyQt%29) |
-| 8 | Expense tracker with a GUI | PyQt | 🔴 Hard | ⬜ To do | [📎 Open](Python/Python%28PyQt%29) |
-| 9 | Personal portfolio website | React | 🟡 Medium | ✅ Done | [📎 Open](React/PersonalPortfolio/portfolio/) |
-| 10 | Weather app using an API | React | 🔴 Hard | ✅ Done | [📎 Open](React/WeatherApp/weather-app/) |
+| 1 | Console calculator | C++ | 🟢 Easy | ✅ Done | [📎 Open](C++/Calculator/) |
+| 2 | Mini Game | C++ | 🟢 Easy | ✅ Done | [📎 Open](C++/MiniGame/) |
+| 3 | Library management system | C++ | 🟡 Medium | ⬜ To do | [📎 Open](C++) |
+| 4 | To-do list app | Kotlin | 🟡 Medium | ⬜ To do | [📎 Open](Kotlin) |
+| 5 | BMI calculator for Android | Kotlin | 🟢 Easy | ⬜ To do | [📎 Open](Kotlin) |
+| 6 | Number guessing game | Python | 🟢 Easy | ✅ Done | [📎 Open](Python/Python) |
+| 7 | File organizer script | Python | 🟡 Medium | ✅ Done | [📎 Open](Python/Python) |
+| 8 | Notepad application | PyQt | 🟡 Medium | ⬜ To do | [📎 Open](Python/Python%28PyQt%29) |
+| 9 | Expense tracker with a GUI | PyQt | 🔴 Hard | ⬜ To do | [📎 Open](Python/Python%28PyQt%29) |
+| 10 | Personal portfolio website | React | 🟡 Medium | ✅ Done | [📎 Open](React/PersonalPortfolio/portfolio/) |
+| 11 | Weather app using an API | React | 🔴 Hard | ✅ Done | [📎 Open](React/WeatherApp/weather-app/) |
 
 **Links:** to point at a specific task, replace the path in `(...)` with your file or folder, e.g. `[📎 Open]`.
 
